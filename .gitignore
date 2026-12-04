@@ -1,0 +1,32 @@
+# Local data and credentials
+server/data/
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite-*
+**/*.sqlite3
+**/*.sqlite3-*
+.env
+.env.*
+!.env.example
+**/local.properties
+**/key.properties
+**/*.jks
+**/*.keystore
+
+# Generated files and installable binaries
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/ephemeral/
+**/releases/
+*.apk
+*.aab
+*.log
+**/__pycache__/
+**/.idea/
+**/node_modules/
+.DS_Store
+
+# Previous private Sites hosting configuration
+.openai/

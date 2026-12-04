@@ -1,0 +1,8 @@
+{
+  "name": "telecom-local-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {"node": ">=22.13.0"},
+  "scripts": {"start": "node server.mjs", "test": "node --test"}
+}
